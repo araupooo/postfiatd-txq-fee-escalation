@@ -1,0 +1,444 @@
+{
+  "anchors": [
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "TxQ class + fee-escalation overview",
+      "line": 60
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "TxQ::baseLevel",
+      "line": 64
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "TxQ::Setup",
+      "line": 69
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "TxQ::Metrics",
+      "line": 164
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "TxQ::apply decl (terQUEUED)",
+      "line": 271
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "FeeMetrics class",
+      "line": 377
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "FeeMetrics ctor clamps",
+      "line": 402
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "scaleFeeLevel decl",
+      "line": 469
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "escalatedSeriesFeeLevel decl",
+      "line": 502
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "MaybeTx retriesAllowed",
+      "line": 580
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "OrderCandidates",
+      "line": 631
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "TxQAccount penalties",
+      "line": 681
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "toDrops",
+      "line": 863
+    },
+    {
+      "file": "src/xrpld/app/misc/TxQ.h",
+      "label": "toFeeLevel",
+      "line": 870
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "getFeeLevelPaid",
+      "line": 39
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "increase (replacement percent)",
+      "line": 75
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "FeeMetrics::update",
+      "line": 84
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "FeeMetrics::scaleFeeLevel",
+      "line": 173
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "sumOfFirstSquares",
+      "line": 197
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "escalatedSeriesFeeLevel impl",
+      "line": 234
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "TxQ::isFull",
+      "line": 376
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "TxQ::canBeHeld",
+      "line": 384
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "tryClearAccountQueueUpThruTx",
+      "line": 518
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "admission overview comment",
+      "line": 616
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "TxQ::apply",
+      "line": 730
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "replacement strict-greater check",
+      "line": 913
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "queue-full eviction",
+      "line": 1243
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "terQUEUED return",
+      "line": 1350
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "processClosedLedger",
+      "line": 1366
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "TxQ::accept",
+      "line": 1435
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "nextQueuableSeqImpl",
+      "line": 1622
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "tryDirectApply",
+      "line": 1679
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "getMetrics",
+      "line": 1778
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "getTxRequiredFeeAndSeq",
+      "line": 1800
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "doRPC fee levels",
+      "line": 1860
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/TxQ.cpp",
+      "label": "setup_TxQ",
+      "line": 1915
+    },
+    {
+      "file": "src/xrpld/app/misc/LoadFeeTrack.h",
+      "label": "LoadFeeTrack class",
+      "line": 44
+    },
+    {
+      "file": "src/xrpld/app/misc/LoadFeeTrack.h",
+      "label": "lftNormalFee",
+      "line": 141
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/LoadFeeTrack.cpp",
+      "label": "raiseLocalFee",
+      "line": 32
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/LoadFeeTrack.cpp",
+      "label": "lowerLocalFee",
+      "line": 60
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/LoadFeeTrack.cpp",
+      "label": "scaleFeeLoad",
+      "line": 84
+    },
+    {
+      "file": "src/xrpld/app/misc/FeeVote.h",
+      "label": "FeeVote interface",
+      "line": 31
+    },
+    {
+      "file": "src/xrpld/app/misc/FeeVoteImpl.cpp",
+      "label": "VotableValue",
+      "line": 31
+    },
+    {
+      "file": "src/xrpld/app/misc/FeeVoteImpl.cpp",
+      "label": "VotableValue::getVotes",
+      "line": 70
+    },
+    {
+      "file": "src/xrpld/app/misc/FeeVoteImpl.cpp",
+      "label": "FeeVoteImpl::doValidation",
+      "line": 120
+    },
+    {
+      "file": "src/xrpld/app/misc/FeeVoteImpl.cpp",
+      "label": "FeeVoteImpl::doVoting",
+      "line": 196
+    },
+    {
+      "file": "src/xrpld/core/Config.h",
+      "label": "FeeSetup defaults",
+      "line": 66
+    },
+    {
+      "file": "src/libxrpl/protocol/TER.cpp",
+      "label": "terQUEUED text",
+      "line": 234
+    },
+    {
+      "file": "src/libxrpl/protocol/TER.cpp",
+      "label": "telCAN_NOT_QUEUE_FULL text",
+      "line": 167
+    },
+    {
+      "file": "src/libxrpl/basics/mulDiv.cpp",
+      "label": "mulDiv impl",
+      "line": 32
+    },
+    {
+      "file": "include/xrpl/protocol/SeqProxy.h",
+      "label": "SeqProxy ordering note",
+      "line": 112
+    },
+    {
+      "file": "src/xrpld/app/misc/NetworkOPs.cpp",
+      "label": "terQUEUED held handling",
+      "line": 1602
+    },
+    {
+      "file": "src/xrpld/app/ledger/detail/OpenLedger.cpp",
+      "label": "OpenLedger terQUEUED success",
+      "line": 186
+    },
+    {
+      "file": "src/xrpld/app/main/LoadManager.cpp",
+      "label": "LoadManager raise/lower",
+      "line": 181
+    }
+  ],
+  "documented_defaults": {
+    "ledgers_in_queue": "20",
+    "maximum_txn_per_account": "10",
+    "minimum_escalation_multiplier": "500",
+    "minimum_last_ledger_buffer": "2",
+    "minimum_queue_size": "2000",
+    "minimum_txn_in_ledger": "5",
+    "minimum_txn_in_ledger_standalone": "1000",
+    "retry_sequence_percent": "25",
+    "target_txn_in_ledger": "50",
+    "zero_basefee_transaction_feelevel": "256000"
+  },
+  "fee_setup": {
+    "account_reserve_expr": "10 * DROPS_PER_XRP",
+    "owner_reserve_expr": "2 * DROPS_PER_XRP",
+    "reference_fee_drops": 10
+  },
+  "input_files": [
+    "src/xrpld/app/misc/TxQ.h",
+    "src/xrpld/app/misc/detail/TxQ.cpp",
+    "src/xrpld/app/misc/LoadFeeTrack.h",
+    "src/xrpld/app/misc/detail/LoadFeeTrack.cpp",
+    "src/xrpld/app/misc/FeeVote.h",
+    "src/xrpld/app/misc/FeeVoteImpl.cpp",
+    "src/xrpld/app/misc/NetworkOPs.cpp",
+    "src/xrpld/app/ledger/detail/OpenLedger.cpp",
+    "src/xrpld/app/main/LoadManager.cpp",
+    "src/xrpld/core/Config.h",
+    "src/libxrpl/protocol/TER.cpp",
+    "src/libxrpl/basics/mulDiv.cpp",
+    "include/xrpl/basics/mulDiv.h",
+    "include/xrpl/protocol/SeqProxy.h",
+    "src/test/app/TxQ_test.cpp",
+    "src/test/app/LoadFeeTrack_test.cpp",
+    "src/test/app/FeeVote_test.cpp",
+    "cfg/postfiatd-example.cfg",
+    "cfg/postfiatd-mainnet-full.cfg",
+    "cfg/postfiatd-mainnet-medium.cfg",
+    "cfg/postfiatd-mainnet-light.cfg",
+    "cfg/postfiatd-testnet-full.cfg",
+    "cfg/postfiatd-testnet-medium.cfg",
+    "cfg/postfiatd-testnet-light.cfg",
+    "cfg/postfiatd-devnet-full.cfg",
+    "cfg/postfiatd-devnet-medium.cfg",
+    "cfg/postfiatd-devnet-light.cfg",
+    "cfg/postfiatd-ai-devnet-full.cfg",
+    "cfg/postfiatd-ai-devnet-medium.cfg",
+    "cfg/postfiatd-ai-devnet-light.cfg"
+  ],
+  "load_fee_track": {
+    "lftFeeDecFraction": 4,
+    "lftFeeIncFraction": 4,
+    "lftFeeMax": 256000000,
+    "lftNormalFee": 256
+  },
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "profiles_with_transaction_queue_section": 13,
+  "setup": {
+    "baseLevel": 256,
+    "ledgersInQueue": 20,
+    "maximumTxnPerAccount": 10,
+    "minimumEscalationMultiplier": 128000,
+    "minimumEscalationMultiplier_expr": "baseLevel * 500",
+    "minimumLastLedgerBuffer": 2,
+    "minimumTxnInLedger": 32,
+    "minimumTxnInLedgerSA": 1000,
+    "normalConsensusIncreasePercent": 20,
+    "queueSizeMin": 2000,
+    "retriesAllowed": 10,
+    "retrySequencePercent": 25,
+    "slowConsensusDecreasePercent": 50,
+    "targetTxnInLedger": 256
+  },
+  "setup_clamps": {
+    "max_lt_min_throws": true,
+    "normal_clamp_0_1000": true,
+    "slow_clamp_0_100": true
+  },
+  "setup_config_keys": [
+    "ledgers_in_queue",
+    "maximum_txn_in_ledger",
+    "maximum_txn_per_account",
+    "minimum_escalation_multiplier",
+    "minimum_last_ledger_buffer",
+    "minimum_queue_size",
+    "minimum_txn_in_ledger",
+    "minimum_txn_in_ledger_standalone",
+    "normal_consensus_increase_percent",
+    "retry_sequence_percent",
+    "slow_consensus_decrease_percent",
+    "target_txn_in_ledger"
+  ],
+  "stale_comment_checks": {
+    "minimum_escalation_multiplier": true,
+    "minimum_txn_in_ledger": true,
+    "target_txn_in_ledger": true,
+    "zero_basefee_documented": true,
+    "zero_basefee_unread_by_setup": true
+  },
+  "ter_texts": {
+    "telCAN_NOT_QUEUE": "Can not queue at this time.",
+    "telCAN_NOT_QUEUE_BALANCE": "Can not queue at this time: insufficient balance to pay all queued fees.",
+    "telCAN_NOT_QUEUE_BLOCKED": "Can not queue at this time: blocking transaction in queue.",
+    "telCAN_NOT_QUEUE_BLOCKS": "Can not queue at this time: would block later queued transaction(s).",
+    "telCAN_NOT_QUEUE_FEE": "Can not queue at this time: fee insufficient to replace queued transaction.",
+    "telCAN_NOT_QUEUE_FULL": "Can not queue at this time: queue is full.",
+    "terQUEUED": "Held until escalated fee drops."
+  },
+  "tests": {
+    "src/test/app/FeeVote_test.cpp": {
+      "beast_expect": 63,
+      "lines": 805,
+      "test_fns": [
+        "testBasic",
+        "testDoValidation",
+        "testDoVoting",
+        "testMultipleFeeUpdates",
+        "testPartialFieldUpdates",
+        "testPseudoTransactionProperties",
+        "testSetup",
+        "testSingleInvalidTransaction",
+        "testTransactionValidation",
+        "testWrongLedgerSequence"
+      ]
+    },
+    "src/test/app/LoadFeeTrack_test.cpp": {
+      "beast_expect": 9,
+      "lines": 92,
+      "test_fns": []
+    },
+    "src/test/app/TxQ_test.cpp": {
+      "beast_expect": 372,
+      "lines": 5070,
+      "test_fns": [
+        "testAccountInfo",
+        "testAcctInQueueButEmpty",
+        "testAcctTxnID",
+        "testBlockersSeq",
+        "testBlockersTicket",
+        "testCancelQueuedOffers",
+        "testClearQueuedAccountTxs",
+        "testConsequences",
+        "testExpirationReplacement",
+        "testFailInPreclaim",
+        "testFullQueueGapFill",
+        "testInFlightBalance",
+        "testInLedgerSeq",
+        "testInLedgerTicket",
+        "testLastLedgerSeq",
+        "testLocalTxRetry",
+        "testMaximum",
+        "testMultiTxnPerAccount",
+        "testQueueFullDropPenalty",
+        "testQueueSeq",
+        "testQueueTicket",
+        "testQueuedTxFails",
+        "testRPC",
+        "testReexecutePreflight",
+        "testScaling",
+        "testServerInfo",
+        "testServerSubscribe",
+        "testSignAndSubmitSequence",
+        "testTecResult",
+        "testTieBreaking",
+        "testUnexpectedBalanceChange",
+        "testZeroFeeTxn",
+        "testZeroReferenceFee"
+      ]
+    }
+  }
+}

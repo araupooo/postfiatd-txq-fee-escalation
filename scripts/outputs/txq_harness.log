@@ -1,0 +1,192 @@
+T001 muldiv-floor inputs=[10, 256, 3] result=853 sha256=f726916db9566bf05b7b4766722236099ca6f91862f9ebefb85426aff34c9967 PASS
+T002 muldiv-exact inputs=[256, 10, 256] result=10 sha256=654443d001c698d6714b4e0f1a6da3f4d6a47c8c2b0d6e8e78fb915bf0ee0519 PASS
+T003 muldiv-zero-value inputs=[0, 999, 7] result=0 sha256=1cbcab9056d73de76407df79f3addb60052f0fb685e80dc6760c0606e115bf67 PASS
+T004 muldiv-overflow-none inputs=[18446744073709551615, 2, 1] result=null sha256=e9c3bbd913ffd8bcd298df6ddef7795855f5d92f68ca4b2fa015b03ea864dda9 PASS
+T005 muldiv-max-ok inputs=[18446744073709551615, 1, 1] result=18446744073709551615 sha256=fe85119120e6fd71e8f0e1f37813ad65f87a24016afb748b91dc39e6ba208b7d PASS
+T006 muldiv-just-over inputs=[18446744073709551615, 3, 2] result=null sha256=085a4ec16b426e5ef62482773538f1034d4273f78eb517ad85a73b6a4b89710c PASS
+T007 fee-level-reference inputs=[10, 10] result=256 sha256=ef7e4b41ae77b7ec18dafddcb6ee1c1a7b9babea251a083a5fa5e8ae95d1f26f PASS
+T008 fee-level-double inputs=[10, 20] result=512 sha256=9000831db3aef9c44002ebf80105c9a010c6fa86d474be2053f8fbd2459e30f7 PASS
+T009 fee-level-floor-rounding inputs=[3, 10] result=853 sha256=de97c63439305e562af32d9e430b559df79599fa8de824286abd30e6233dcce8 PASS
+T010 fee-level-below-base inputs=[10, 9] result=230 sha256=ad10028e04566a1afaf7699d7208de2a7e9d095139ad61c2c12bce20cdd74acf PASS
+T011 fee-level-zero-fee inputs=[10, 0] result=0 sha256=7276668d3244d2573cbf55113c715a73d4c52246d307f6cfe2248265ed113b74 PASS
+T012 fee-level-zero-base-default-shift inputs=[0, 0, 10] result=256 sha256=79394fbb21d41db6909239880ef180cc0b8a7823425ac829251575154b90246f PASS
+T013 fee-level-zero-base-paid inputs=[0, 10, 10] result=512 sha256=ce37e0276ec420f019921d296b1c645192481af2e8a457bdabd04d7d5e43a44c PASS
+T014 fee-level-zero-base-zero-default inputs=[0, 0, 0] result=256 sha256=0d79efc515ddc5a76140e39dbb1a238d02b63383b94f29a33f6241dcf2b5b3a9 PASS
+T015 fee-level-huge-overflow-cap inputs=[1, 18446744073709551615] result=18446744073709551615 sha256=bb6770e7a86feb09f0ddf074057eb11b34634141ae50c9b32dba5f3482ec0bda PASS
+T016 to-drops-reference inputs=[256, 10] result=10 sha256=ab7584c4180578d17144cfcb5e92a810ea9a18c42186ec061480f0629c6886cf PASS
+T017 to-drops-floor inputs=[257, 10] result=10 sha256=7f49bd66f6a54ee8ad8ec00bef4b02b017a57a4b6b7f876668ae7de6b9172c94 PASS
+T018 to-drops-floor2 inputs=[281, 10] result=10 sha256=62334efa01b37b1734b3e6ab3ac43d0a5b40d8491a2a7741226d0f62419c01d2 PASS
+T019 to-drops-next inputs=[282, 10] result=11 sha256=4f3d2b3a5cafc688289618a311302b5f281c903f8f493b0eb7172f0b728ba411 PASS
+T020 to-fee-level-floor inputs=[11, 10] result=281 sha256=813d7129525b24d0bccfb70aeff152d35184f0372d8a3488d183f4f203865aca PASS
+T021 rpc-open-fee-roundup inputs=[257, 10] result=11 sha256=e482544a8d9b333c210e0ba176a147356aeaf3a3f19e35144373717551ffb780 PASS
+T022 rpc-open-fee-exact inputs=[256, 10] result=10 sha256=a6feaf0e4479f9649fe50e673f26fa82deb587839a15306a597a804b79b5d306 PASS
+T023 rpc-open-fee-zero-base-escalated inputs=[128000, 0] result=500 sha256=5932de753e277f01342cc99138c49352346511ab091196060c2ded01611cc398 PASS
+T024 rpc-open-fee-zero-base-flat inputs=[256, 0] result=0 sha256=e4ab76ed207e7b5e1b15913384ecd926e3f96ff17d4676b1c08683b502953420 PASS
+T025 scale-target32-cur0 inputs=[0, 32, 128000] result=256 sha256=07f413a52df10dae9738e0906c74a5c11a718500100f339ed3c3207cc40183f0 PASS
+T026 scale-target32-cur31 inputs=[31, 32, 128000] result=256 sha256=960dedd67d98a6feb99946381300d223d795759c241903f5520ead1184fc5d58 PASS
+T027 scale-target32-cur32 inputs=[32, 32, 128000] result=256 sha256=a1336d0f7a7fa54e61412ae9dd039547691c1830e094c4673ffe9b5abf72f4bc PASS
+T028 scale-target32-cur33 inputs=[33, 32, 128000] result=136125 sha256=599357d8831d745a504f9da1d97b80121460a9d733e2c49c69b3b4f9ea995c39 PASS
+T029 scale-target32-cur64 inputs=[64, 32, 128000] result=512000 sha256=ca9552f7b7d852ebe8510a5234e106dea15fcf6d58f8b8146cc406812f6320e0 PASS
+T030 scale-target32-cur256 inputs=[256, 32, 128000] result=8192000 sha256=8c7bdfd342f1d39628bf57f225834c5f06d06b2dd9193539e0be36cb1288f81d PASS
+T031 scale-at-target256 inputs=[256, 256, 128000] result=256 sha256=8dd09e69688b100bb837d8a08bab347fd43eb690b792ae1fa97552f9a9f75453 PASS
+T032 scale-just-over-target256 inputs=[257, 256, 128000] result=129001 sha256=1cbbffbd16f10b81a57c4f7bc5af8823ab35fdd3efb0fa9183e5f63043498975 PASS
+T033 scale-double-target inputs=[512, 256, 128000] result=512000 sha256=ad6c1656f61e700b072d6c69b2c3638e05dcb05b45f208f6c2fab3c8dbe51938 PASS
+T034 scale-median-mult inputs=[100, 50, 512] result=2048 sha256=23b10e0366ae22885278cdad2c522bc171901506197de48d77175c7713e84d85 PASS
+T035 scale-floor-rounding inputs=[33, 32, 1000] result=1063 sha256=3e35702a76fc3a46a0e69c85e3710738828078b10d0c0649bb1d857fd7cf6a14 PASS
+T036 scale-overflow-cap inputs=[1000000000, 1, 18446744073709551615] result=18446744073709551615 sha256=cb2162bec0688386ef093e0eef8c0f68986033c37e78b5d661a2612737cdf2d5 PASS
+T037 scale-standalone-target inputs=[1000, 1000, 128000] result=256 sha256=43e1fb6777f94c3b4c637c1d793a8445cd280565ffa7e56865361ecc1879e19b PASS
+T038 scale-standalone-over inputs=[1001, 1000, 128000] result=128256 sha256=6ace3b02e7224a3c4abd4daee65ea02d6f77df2ff116314fc350c87053a4159b PASS
+T039 series-single inputs=[33, 0, 1, 32, 128000] result=[true, 136125] sha256=5d966cb62ec55344f11a1c5c5b5526190cdc39e3f4107f5d6c2ab22610689b23 PASS
+T040 series-three inputs=[33, 0, 3, 32, 128000] result=[true, 433750] sha256=4cd6ecd956eb2f1923008b5d2d36fafbf75a90a56fb7ce0b19c7c8a1bd9ebed3 PASS
+T041 series-extra-count inputs=[30, 5, 2, 32, 128000] result=[true, 315125] sha256=23b409066ac245789b9bd3befa138f520fa9b08fc81b473642457b6d99c40361 PASS
+T042 series-sum-squares-1 inputs=[1] result=[true, 1] sha256=3f95180ca82dbd338e876ae27acac2f05e569a906164fc2e2560e20703d62365 PASS
+T043 series-sum-squares-2 inputs=[2] result=[true, 5] sha256=1e2c35b81309aacdc8561ec7d11fdf692eb338f57b2005af7a27be158ea551a6 PASS
+T044 series-sum-squares-boundary-ok inputs=[2097151] result=[true, 3074455146595352576] sha256=4eb377805d82872ae1ffb50e7daa81652a1c97729f334dc4b16af6fab0c769e2 PASS
+T045 series-sum-squares-overflow inputs=[2097152] result=[false, 18446744073709551615] sha256=9e25a9cdeeaea1dbbec1b0ff9ac250576f82cb15073cf0df85671a5d6746cfc3 PASS
+T046 series-huge-overflow inputs=[2097152, 0, 1, 32, 128000] result=[false, 18446744073709551615] sha256=d51671f2be6c4b949d236849a0f05818c86f075c65a316bbf73e546b888451cb PASS
+T047 series-muldiv-overflow-ub-flag inputs=[100, 0, 10, 1, 18446744073709551615] result=[false, "deref-disengaged-optional-ub"] sha256=18ac51c46048b8d50905f441578e6a664dcdcb9c9ff426e3fabd6e0c26329c35 PASS
+T048 median-empty-minimum inputs=[[], 128000] result=128000 sha256=a7974ad4ea58f17379b95c51228985b1e0d02f0dbe3ca187bebbf45273ac4f39 PASS
+T049 median-single-below-min inputs=[[256]] result=128000 sha256=7f9e48746f31d262a5ac3eccfb96f9a6277fe52bd6cad24cba535a73c91f9cdd PASS
+T050 median-single-above-min inputs=[[200000]] result=200000 sha256=b6a27862c3d00be17c20943d1aee6ea1df6e209be448a35a64ff878e08467281 PASS
+T051 median-odd inputs=[[300000, 100000, 200000]] result=200000 sha256=74b78f66e1be955f2158c9231a2e15ec83e7b2d05ee5db4369725421937dc198 PASS
+T052 median-even-rounds-up inputs=[[200001, 200000]] result=200001 sha256=e5a0c05fcfe47c82e1fe426786aa3994916be15af7adde1c1d9a485bb127bb24 PASS
+T053 median-even-exact inputs=[[200002, 200000]] result=200001 sha256=da90b81a49fe413771b8c94353c385eaa2c590d505e6997bb13fa317e2f7371c PASS
+T054 median-all-cheap-floored inputs=[[256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256, 256]] result=128000 sha256=8f726872fce35b6e15f9f3f170a6c40122a1c61d25ee5184403d2ab594721e20 PASS
+T055 update-no-change-small inputs=[32, 10, false, []] result=[32, []] sha256=d90563289a886564559fb2594ed8dd9a4404b80d89140d7d0c3046b7a30b4274 PASS
+T056 update-at-expected-over-target-grows inputs=[300, 300, false, []] result=[360, [360]] sha256=c2bd203eba37a9cd0de77044c55687177b9a2c84fb68d16341592fe892cf1f1c PASS
+T057 update-grow-fast inputs=[32, 100, false, []] result=[120, [120]] sha256=63e5b874a66b5dfcd9ca0b758c7b3cefbb2825ede6e0bfddf8f1e5bc316b02d5 PASS
+T058 update-grow-over-target-only inputs=[500, 300, false, []] result=[486, [360]] sha256=0512c996dcfab7e1f455ae3ca3ddb8388b736dc5d702fdf216bbb06c0df3a0d3 PASS
+T059 update-shrink-slowly inputs=[1000, 300, false, [360]] result=[936, [360, 360]] sha256=86a3670f68a935761846e9b12bfb42780def9d37244dba6eff356c6562610a52 PASS
+T060 update-no-trigger-keeps-recent inputs=[100, 90, false, [500]] result=[100, [500]] sha256=e5a283d0ba4c6bccf9f16fa673be9ca6204d66db25cac7bc44ebe9a7ea0f7c82 PASS
+T061 update-recent-buffer-remembered inputs=[600, 300, false, [720]] result=[720, [720, 360]] sha256=47fb1f100863e4c55de290a079ba23ebd0320804b198aa5347a6e661a04b3463 PASS
+T062 update-maximum-cap inputs=[32, 10000, false, [], 500] result=[500, [12000]] sha256=7e0620a42988e6c83461c737bcf3476f6eed0fa9c69cd1545fea2381df769068 PASS
+T063 update-timeleap-halve inputs=[1000, 1000, true, [1200]] result=[500, []] sha256=1f757f830d85ae49b2aab1762a397a34b79ac04cbdaae3f12822d82635b28c5f PASS
+T064 update-timeleap-minimum-floor inputs=[40, 6, true, []] result=[32, []] sha256=e2fe4433a1edff41e6947f975f75a3a671df2db002dd96c6eb0e6a91d8b906f3 PASS
+T065 update-timeleap-upper-clamp inputs=[100, 10000, true, []] result=[50, []] sha256=64c221103e373393bee856885cb43d68e27fc7ac393ea930c180e8c339cc67c7 PASS
+T066 update-timeleap-clears-recent inputs=[500, 500, true, [600, 700]] result=[250, []] sha256=18cb4deadf6f051f3b1b1af273003591bd3f362547b8765af5a431f1d562dcf9 PASS
+T067 update-buffer-cap-20 inputs=[32, 100, false, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]] result=[120, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 120]] sha256=3c4d67812090978f4e6560442e291d44b61fd7c67552bbc2f3dee473544e2515 PASS
+T068 replace-doc-example-equal-fails inputs=[512, 640] result=false sha256=799d5c016e312f827e2d1b172746126918d1e05fd3e2e03a05a7d1b085853fba PASS
+T069 replace-doc-example-plus-one inputs=[512, 641] result=true sha256=543f8666501f1ac8a8ec18b42f781ce83ebca98fcafc1a6ddcf011c753e6e4ad PASS
+T070 replace-same-fee-fails inputs=[256, 256] result=false sha256=898d65c07763c7e7adb3e74ea7ad199daf8a07984ac42c7793c72bfa5d7591d4 PASS
+T071 replace-floor-rounding inputs=[257, 321] result=false sha256=1656ba2f8d05bce4e4d4f8d95a941d9fe18fa29e3f998d904770ee1aad884f49 PASS
+T072 replace-floor-rounding-plus inputs=[257, 322] result=true sha256=40d298c8bc99fc90a0e704c5a880d8d701841410adc4f6e5b7d8ea25d5e44dd9 PASS
+T073 replace-zero-pct-equal-fails inputs=[256, 256, 0] result=false sha256=a5fb012a9c91c2466934237bd3b0cabdd5bab02f731be6f3081e25c1baf03704 PASS
+T074 replace-zero-pct-plus-one inputs=[256, 257, 0] result=true sha256=9b2d7205229560bdb360b75b0f4e8d85d54514cc979a67b0685e13f734e97a62 PASS
+T075 replace-huge-overflow-cap inputs=[18446744073709551615, 18446744073709551615] result=false sha256=ea948befee0634e48ae400ea695a02560432e4f8bc1f02438f417e12e3865e3e PASS
+T076 increase-25pct inputs=[512, 25] result=640 sha256=afd53a53406d70599b31cb4b10350932d973a528787cf7eb295df5a4c55ef71a PASS
+T077 increase-floor inputs=[255, 25] result=318 sha256=c4aaf64c42f0925c4208fee1e2380f1629175a031cc52a3d7ba0206e477f4f67 PASS
+T078 held-ok-new-account inputs=[] result="tesSUCCESS" sha256=de8c18123813c2d07f4d222ef5b28eadc4f13dfb31ebed7660a50e2d4aecc1f7 PASS
+T079 held-prev-txn-id inputs=[] result="telCAN_NOT_QUEUE" sha256=8c2ce9afc6763f52e8d779bfaf23acb4ac5842979c7de819332ba89539102188 PASS
+T080 held-acct-txn-id inputs=[] result="telCAN_NOT_QUEUE" sha256=c34df7e45b3fa06b56021471ae5a2c277896994a000bf35d6867b5a1434a3f60 PASS
+T081 held-fail-hard inputs=[] result="telCAN_NOT_QUEUE" sha256=139e5922056b6d3769ff3c4bda7e16ff96ded1672fc7a11ae1612dc69ad6e0a0 PASS
+T082 held-lastvalid-too-soon inputs=[101, 100] result="telCAN_NOT_QUEUE" sha256=a762ef1e79788886bc93b437ec7c48e1607562904274d59ea29cf23e1e57efc3 PASS
+T083 held-lastvalid-exact-buffer inputs=[102, 100] result="tesSUCCESS" sha256=b8bdb78be3a2005e8d230b50e180fd46d03baf035ff808d2ad06d06c82db10f2 PASS
+T084 held-lastvalid-none inputs=[null] result="tesSUCCESS" sha256=6275bdeacc954553c368cec863fea7f5cfa7140bf16b6f5a77be95105ae397f1 PASS
+T085 held-under-account-cap inputs=[9] result="tesSUCCESS" sha256=b258a57ad2a779a85fc47f9d58911a1542ae951a52d4c1ac528ea23d75e3ca20 PASS
+T086 held-at-cap-ticket inputs=[10] result="telCAN_NOT_QUEUE_FULL" sha256=ce3ee541b988c51b0006bb84474dc7972ecfdf452543b59067097c540e9f10fb PASS
+T087 held-at-cap-wrong-seq inputs=[10] result="telCAN_NOT_QUEUE_FULL" sha256=62a72cfc979a5d4f98684331c7d678157fb5d35d40e69a5f125122d6a649602c PASS
+T088 held-at-cap-gap-fill inputs=[10] result="tesSUCCESS" sha256=2c308f8faca68f30d20f5c12da183a757b77cc143f33d924d2335ba1f745eec7 PASS
+T089 held-at-cap-topoff-not-gap inputs=[10] result="telCAN_NOT_QUEUE_FULL" sha256=4d12e97044dab29111aefadcc6ae8a4d882580fb98d8edef04be64127de192ae PASS
+T090 held-replacement-bypasses-cap inputs=[10] result="tesSUCCESS" sha256=bdd1a4af24562fdfef7f0b126a5ad94bc8fe384470aa8708e8eb96136e8ef1ad PASS
+T091 full-no-maxsize inputs=[1000000, null] result=false sha256=18f665a3f1abf1a130e1be4f61b83a4e367cd2c808332688c5d5a7545107dcfe PASS
+T092 full-exact inputs=[2000, 2000] result=true sha256=f416ca922f545f9f0877cc8853674c12aafbb2491dd8c8e6289f8fc9ff17a550 PASS
+T093 full-one-under inputs=[1999, 2000] result=false sha256=f7cc6b8228a525460a23f12b670101eb6878fbc9c9f5202ea2f42a1591a0377e PASS
+T094 full-95pct inputs=[1900, 2000, 95] result=true sha256=03f0bc3d257e94352e17b221c4c2f9852a95f4ff11bdd57696490f3b5f84f6a0 PASS
+T095 full-95pct-under inputs=[1899, 2000, 95] result=false sha256=3c37a1d7dcda1b4e018668891d7389750709f686c0ea30eb4889e1ebbe9a88a2 PASS
+T096 full-95pct-floor-small inputs=[9, 10, 95] result=true sha256=63b190f7ff971fb52487bf783799b54e3e3589bfe4eb569a31602ec19caddac3 PASS
+T097 evict-cheaper-end-account inputs=[1000] result="evict:b:1:eff=300" sha256=882921f8c680676b0a35e92bada1522dda6c83586924f74795d0cd5cdec54515 PASS
+T098 evict-equal-fee-fails inputs=[300] result="telCAN_NOT_QUEUE_FULL:eff=300" sha256=d89a6c53fabc5e1eb809905038b932dbe9e134c76564057a0d1c8c2191305340 PASS
+T099 evict-average-protects inputs=[500] result="telCAN_NOT_QUEUE_FULL:eff=600" sha256=d859c7a06e662658f91f408a3859716783cfc8ec2db44bae543e6c0c97f42e7f PASS
+T100 evict-average-beaten-drops-last-seq inputs=[601] result="evict:b:2:eff=600" sha256=c723ce58975de7fa713a0628998e87a372805dec63dca493a105fe28f70db66c PASS
+T101 evict-same-account-only inputs=[9999] result="telCAN_NOT_QUEUE_FULL:same-account" sha256=62bba11c5c52ca2104380e619ab22a411efbe8ef4c88337806de51aedb282087 PASS
+T102 evict-skips-own-cheapest inputs=[500] result="evict:b:1:eff=400" sha256=23a603f83d0a85a04237c5787515eef8dff22c8c9beca282fd9c1f5e795fad56 PASS
+T103 evict-average-floor inputs=[334] result="evict:b:3:eff=333" sha256=85448b915491e52b0ff4a0b8b1ddd0aa94a2c86aef3a020b7bfbf52cdda90b18 PASS
+T104 order-fee-desc-xor-asc inputs=[[["low", 256, 7], ["high", 512, 9], ["mid", 256, 3]], 0] result=["high", "mid", "low"] sha256=bd83bbac1d64e43851f2e39ab35c35834b0e00d638d8455b6ad215dd705bb988 PASS
+T105 order-parent-hash-reshuffles-ties inputs=[[["low", 256, 7], ["high", 512, 9], ["mid", 256, 3]], 4] result=["high", "low", "mid"] sha256=015c9cad297494ffb84ed1d7b41f158a015212588868b154adec2c9bb7f21dc0 PASS
+T106 order-seq-before-ticket inputs=[[[true, 1], [false, 999]]] result=[[false, 999], [true, 1]] sha256=a17f2e05a6557535268add82877528641d6df6fa6fc13af498cd815378b2b90f PASS
+T107 order-tickets-by-value inputs=[[[true, 9], [true, 2]]] result=[[true, 2], [true, 9]] sha256=b5cf247b96367f6765ef6bfec27d51b11c409903ebb08a00f659adee61f8de2d PASS
+T108 nextq-empty-queue inputs=[50, []] result=50 sha256=541dab0675b0de055ff1f91a34334d434b24b30dd25bebcf17d78790809dea56 PASS
+T109 nextq-contiguous inputs=[50, [[50, 51], [51, 52]]] result=52 sha256=12e3949c72efa9c2b4059e4e5f405707af699ac2428675261af6ff0ce6e3e26a PASS
+T110 nextq-gap inputs=[50, [[50, 51], [53, 54]]] result=51 sha256=c8d4b3e91d9d4d025fb00a40f96d71399b794d34f8f87c709102a854807ebb03 PASS
+T111 nextq-front-gap inputs=[50, [[52, 53]]] result=50 sha256=8736693b7a4c2d4ba7d261f951255be3984b2079571545e19c4a420f6cbbd54d PASS
+T112 nextq-ticket-create-jump inputs=[50, [[50, 61], [61, 62]]] result=62 sha256=3d6b69a0d14c3960e578b73081ebbbbf4184e84e8bab755a37df31298a3a12fa PASS
+T113 nextq-slipped-into-ledger inputs=[52, [[50, 51], [52, 53]]] result=53 sha256=47e7cf41fbedf1698acbb97a730d7905340e8ab6780f3d242efaa83ffdab6b2c PASS
+T114 admission-empty-exact inputs=[50, 50, 0] result="ok" sha256=4b0e883fbdec41c98348457d5ab72242c5bc584813c3cf0b2510b5f726332203 PASS
+T115 admission-empty-past inputs=[50, 49, 0] result="tefPAST_SEQ" sha256=fe9371101952235af43dd4e1b0c199bc25b777b7a315401c183518d0bbf2e730 PASS
+T116 admission-empty-future-gap inputs=[50, 51, 0] result="terPRE_SEQ" sha256=41cb31084f06be14a3a0bf40c1b5dc28fea83d4a561651b6b0b1ee9fab7131f3 PASS
+T117 admission-queued-past inputs=[50, 49, 3] result="tefPAST_SEQ" sha256=251dd0326d58f8d4fb617c999050522b646ba9073d0bcb2abd0077af8c2c54ab PASS
+T118 ticket-in-ledger inputs=[true, 60, 50] result="ok" sha256=33adfd05f2d3c9ac1fa16adc3d2a70cb49a2004ba11e05e3255439ea0d383ea7 PASS
+T119 ticket-missing-past inputs=[false, 49, 50] result="tefNO_TICKET" sha256=5f1c09c8fee404005e8baecf2edb43a09d868c2d6e753b3d1f2fd16105305ae9 PASS
+T120 ticket-missing-future inputs=[false, 60, 50] result="terPRE_TICKET" sha256=a2ff96bacd7c06fd43ed15c200b7c638787aeb54765e10b254901798cc640c9d PASS
+T121 blocker-alone-ok inputs=[true, 0, 50, null] result="ok" sha256=738fc2ec9ca501b4d896cb203519102c781a6cb62c1bb7ae168a7414abcb2654 PASS
+T122 blocker-replaces-lone inputs=[true, 1, 50, 50] result="ok" sha256=0e9ea1d95522838faffd6e37fb9ae4d4dd4a58be51bced9c5165516a31e92ea9 PASS
+T123 blocker-with-others inputs=[true, 2, 50, 50] result="telCAN_NOT_QUEUE_BLOCKS" sha256=856e017d52512e25c6b08e0d12b7cf4cab339508330e3f684a2ee0f6cec2221d PASS
+T124 blocker-not-replacing-lone inputs=[true, 1, 51, 50] result="telCAN_NOT_QUEUE_BLOCKS" sha256=760ae1f933bb200d5f2e76cd56d2fc4662848fedef901ae4ec760497ff683a41 PASS
+T125 queued-blocker-blocks inputs=[false, 1, 51, 50, true] result="telCAN_NOT_QUEUE_BLOCKED" sha256=668b4da07e11ea84390a27fb1afe4ae7a85d259e5003dbeb8378bd28668b626b PASS
+T126 queued-blocker-replace-ok inputs=[false, 1, 50, 50, true] result="ok" sha256=25ba48007cf694c4692e9a09a6c9a20a32c368dd700f33634c4e97850f4ce868 PASS
+T127 balance-fees-under inputs=[100, 1000, 200, 10] result=true sha256=34bef59ae187932628d24c4bef1b1755fa7e05b9a16555f181fd70e4d37ce915 PASS
+T128 balance-fees-equal-balance inputs=[1000, 1000, 200, 10] result=false sha256=37833c6feaf11a39093bedd2d25fd267d27bdefdeb9e9bf7dbb7a1b07e022be7 PASS
+T129 balance-fees-equal-reserve inputs=[200, 1000, 200, 10] result=false sha256=1140fd340702530589f3117b267a493641ccefbc6b04c50a206057107d884e94 PASS
+T130 balance-reserve-ignored-small inputs=[200, 1000, 100, 10] result=true sha256=36d933a7a1f2a3c47ecc6a2a5bf0407cce648075908e23d62538f480d984e4e8 PASS
+T131 balance-reserve-boundary-10x inputs=[101, 1000, 101, 10] result=false sha256=d4ea034e9a3caec825d46868508e564c9b79ac55aff8000c4d515d9aebb10226 PASS
+T132 accept-all-apply inputs=[] result=["a:applied", "b:applied", "queue=", "retryPenalty=", "dropPenalty="] sha256=7eb0fdf98c32080edece413b35804295ff24ccaa098acb845f4c0b3faec0244f PASS
+T133 accept-breaks-below-required inputs=[] result=["a:applied", "b:break-below-required", "queue=b,c", "retryPenalty=", "dropPenalty="] sha256=70f280f217c7cd0cd8476731066386a0010b86fb6654aea8a5feccd4d4f1217a PASS
+T134 accept-successor-revisited inputs=[] result=["a2:skip-not-first", "a1:applied", "a2:applied", "queue=", "retryPenalty=", "dropPenalty="] sha256=921beabe9da53fb230ebea8d23e96e4e8873ef9599dafa8d128e0c3f568c3caf PASS
+T135 accept-retry-left-in-queue inputs=[] result=["a:left-retries=9", "queue=a", "retryPenalty=", "dropPenalty="] sha256=7b899aa897722b5f2122cb464a1fce4946e4344e1c67b05ef0d6cb709901700b PASS
+T136 accept-retries-exhausted-drop inputs=[] result=["a:dropped-retry-penalty", "queue=", "retryPenalty=A", "dropPenalty="] sha256=dd4cf504527872044a4dfdf67c5086137147f4de84750ca80a8a01c22bd0f8a3 PASS
+T137 accept-tef-drop-penalty inputs=[] result=["a:dropped-tef-drop-penalty", "queue=", "retryPenalty=", "dropPenalty=A"] sha256=464cabc7c52d9cd752e19d5c03ab4dcb9a4fa6166eda6cccc3acd04498cd0f47 PASS
+T138 accept-retry-penalty-cuts-to-one inputs=[] result=["a:left-retries=1", "queue=a", "retryPenalty=A", "dropPenalty="] sha256=6760f489c8e052d0fbd3f19b5dc47e029769b46fa2bbaaf09c7afb5d9d0604cf PASS
+T139 accept-drop-penalty-near-full-tail inputs=[] result=["a1:left-retries=9", "a2:dropped-near-full-tail", "queue=a1", "retryPenalty=", "dropPenalty=A"] sha256=ab3f56a172118c0805b2ff54314476f62579d77b38aae702e7896edab38650d0 PASS
+T140 accept-drop-penalty-near-full-ticket inputs=[] result=["t1:left-retries=9", "t1:dropped-near-full-ticket", "a1:applied", "queue=", "retryPenalty=", "dropPenalty=A"] sha256=00f2daa7c7ede91909a54f179813af7f31d78b8282d076c1e48941b6669e8b59 PASS
+T141 accept-drop-penalty-lone-not-dropped inputs=[] result=["a1:left-retries=9", "queue=a1", "retryPenalty=", "dropPenalty=A"] sha256=9a5b01dbbcbf2fba5cb09d06e31a09ac6723683ae4904a8c363d86890accb9f5 PASS
+T142 accept-exact-required-applies inputs=[] result=["a:applied", "queue=", "retryPenalty=", "dropPenalty="] sha256=831ec1d45bdc4c5d866b7be9be1e09f0f4a444a8fb91c163c3423e1c6d932a1f PASS
+T143 update-timeleap-zero-cut inputs=[32, 10000, true, [], 99] result=[32, []] sha256=ae2edeeaf051944242bbde799e3440945eee7aeeb449edbb86f816c8d4f9cd92 PASS
+T144 accept-tail-drop-does-not-skip-next inputs=[] result=["a2:skip-not-first", "a1:left-retries=9", "a2:dropped-near-full-tail", "b1:applied", "queue=a1", "retryPenalty=", "dropPenalty=A"] sha256=0eb91da5ff2faebae452e1eae043edfb2b3b49ee8c53d318d000ef17be781f74 PASS
+T145 accept-exhausted-tef-retry-penalty inputs=[] result=["a:dropped-retry-penalty", "queue=", "retryPenalty=A", "dropPenalty="] sha256=cb4c6215804db5da51e62fa1071b0f595077ddbaec68155e1dacdbe6b5c4414b PASS
+T146 accept-ticket-drop-revisits-successor inputs=[] result=["t2:left-retries=9", "t0:dropped-tef-drop-penalty", "t1:left-retries=9", "t1:dropped-near-full-ticket", "t2:left-retries=8", "queue=t2", "retryPenalty=", "dropPenalty=A"] sha256=011241bcb273689d355e47c2fd1b2a212c582acff00f15c830c9f898c2e192da PASS
+T147 closed-ledger-maxsize inputs=[] result=[5120, ["c"], ["a", "b"]] sha256=7f64808f8a2b1ca9e8ca6196dfc2d87ba054a897e4b0e54065c0308c6c18618c PASS
+T148 closed-ledger-maxsize-floor inputs=[] result=[2000, [], []] sha256=9b2d21a0f998d12642013b2d0f04de6117368f037f65cade9dfe2bdf5ac44a5b PASS
+T149 closed-ledger-timeleap-keeps-maxsize inputs=[] result=[5120, ["a"], []] sha256=034414b4c00b9f625a957efa493ca845fb61e8c954b5327b78d868a9e8ebde29 PASS
+T150 closed-ledger-expiry-boundary inputs=[] result=[2000, ["b"], ["a"]] sha256=99ae7208d36ca4418bd9dd71d89dca5c5adbeae8a5589838ed50d6598176b3e0 PASS
+T151 metrics-not-full inputs=[] result=256 sha256=ca883661cc677f0de2fa1f17be8126fc0cad95a397b522d3df8cfadbb6180514 PASS
+T152 metrics-full-cheapest-plus-one inputs=[] result=301 sha256=749836426ce830307f48f8170646eb68056b0eb2904c43540e2594da17092965 PASS
+T153 metrics-med-is-multiplier inputs=[] result=999 sha256=003e5ef337f67e497edeec42ccb64ed0eeca6e8223927d543aabc4c73d7ec464 PASS
+T154 metrics-open-escalated inputs=[] result=512000 sha256=73ace780971dac24677a531e56cd0b4f411bfe687b6eb81097145c723f710f74 PASS
+T155 metrics-full-wrap inputs=[] result=0 sha256=5e1e1e3bca31abbdc59efa14cf1ef6d2be17dbd9537c5e036979e23db4e19e18 PASS
+T156 load-raise-first-noop inputs=[] result=false sha256=322bfb300838e566365dce6d655447d1fc707a347b8063b8f6d6ec3ba45194fe PASS
+T157 load-raise-second-applies inputs=[] result=[true, 320] sha256=34c30dd3d808909da515a31ed782fa0a40530030bee3ffa2687c90009e82bc21 PASS
+T158 load-raise-again inputs=[] result=[true, 400] sha256=abeece9e363d3bc2de79d207791b4dca40e9cb151e9ec1e51c76d4c581daa4ef PASS
+T159 load-raise-snaps-to-remote-first inputs=[] result=[true, 1280] sha256=106758f3197681bd5fcd9190ea9fc0092ca4609ada66d4bc57580aea634ba0cd PASS
+T160 load-lower-quarter inputs=[] result=[true, 300, 0] sha256=c4c9befbd84c10dc8fc271e6adc232198dc99e4e2654bc859b6d881ceb51731f PASS
+T161 load-lower-floors-at-normal inputs=[] result=[true, 256] sha256=5dd15fcac42da9aadc223661f2380edb0550076e90aa9c2e6b1fcf95426d57d7 PASS
+T162 load-lower-at-normal-noop inputs=[] result=false sha256=11cfdadc94ce2d3189c5e2dadb75ad1199fe454fa5ca1ba90c8e1dc5e88f121c PASS
+T163 load-raise-capped inputs=[] result=[false, 256000000] sha256=4648c87f2b2c952ff63a309a832b6288bacdd3454ad3230b326da5a10dcc38a3 PASS
+T164 load-factor-max-of-three inputs=[] result=500 sha256=b6a328c5083643670e2c1bec2a1829b998801cec7732f7c684eff124abb8a7bf PASS
+T165 load-scaling-factors inputs=[] result=[500, 500] sha256=ee1175dbcb856f96317c4b44380fdff1f804d1fed4761b341a627194fffccdf6 PASS
+T166 scale-fee-load-normal inputs=[10, 256, 256, 256] result=10 sha256=61ca286d08e4e24aa10f926238ef40ae1d54018d241735a314c07fc601eca61b PASS
+T167 scale-fee-load-double inputs=[10, 512, 256, 256] result=20 sha256=d40e41f482e096b1fb765ac1aceeaad9a717df91c4bbe1b9dea9c25ebfeb3b56 PASS
+T168 scale-fee-load-floor inputs=[10, 300, 256, 256] result=11 sha256=69b2de59bff0a24f12c138969a26f7a944de6bcb3dea588ba368ccf0aaf40df4 PASS
+T169 scale-fee-load-zero-fee inputs=[0, 99999, 256, 256] result=0 sha256=83b17e1306bd5125a82030004eecd46fc52e75763d239bf2b656874d26d871c5 PASS
+T170 scale-fee-load-unlimited-privilege inputs=[10, 512, 256, 256, true] result=10 sha256=14d9a488cedcb525ced09cce24fca06204704c89575aaaa4351a3c80b042f47b PASS
+T171 scale-fee-load-unlimited-4x-boundary inputs=[10, 1024, 256, 256, true] result=40 sha256=82ae265189c46c64732bbf6f420e0449a34ce38cf59614da9b33d563bb8cd77e PASS
+T172 scale-fee-load-overflow-throws inputs=[18446744073709551615, 512, 256, 256] result="throw:overflow_error" sha256=c7016939685832ebeac048b12873df2c0ab1d43c4c8d31d26d34b79abf16035f PASS
+T173 vote-own-target-only inputs=[10, 20, []] result=[20, true] sha256=838d76f7c156b3c17f90a51fd2609f0c823802437ac7cda86252daddc48d7151 PASS
+T174 vote-no-votes-count-current inputs=[10, 20, [null, null]] result=[10, false] sha256=8598c18d7f6f5e67efea56d3fe4a0396bf195ad30be0538904331aaa19e32d73 PASS
+T175 vote-out-of-range-ignored inputs=[10, 20, [100, 100, 100]] result=[20, true] sha256=3f655a9015b879a5db6f0e2a010993638ce5d63ea69b5074eb8d5ce993687a62 PASS
+T176 vote-between-wins inputs=[10, 20, [15, 15]] result=[15, true] sha256=d7fc551ae5117e63e8c1d0752a836e8d940f7a9922d7daf86b56566904819f5d PASS
+T177 vote-tie-smallest-wins inputs=[10, 20, [15]] result=[15, true] sha256=959d9f98e93e527fb0c0717e0a0f5aa56b08ffc9925d4a9f6864e6d81727e0f2 PASS
+T178 vote-tie-with-current inputs=[10, 20, [null]] result=[10, false] sha256=424798acf250fc17fac378e7ba441352505a3524985105f783f75004ea4e1a60 PASS
+T179 vote-downward-range inputs=[20, 10, [15, 15]] result=[15, true] sha256=da12e693040dd47c9912548fd7f2638ebb26d0700cc658d7149f604133a23897 PASS
+T180 vote-target-equals-current inputs=[10, 10, [10, null]] result=[10, false] sha256=f1e7ae252d1ea374bf35d16e6e5e88c8e81c9248ca67945a73567967d46fbc85 PASS
+T181 vote-below-range-ignored-down inputs=[20, 10, [5, 5, 5]] result=[10, true] sha256=99b795ab795ddc5df3b15703d84c31a69c04ed75cd58861ec8b9bd8e1f7b13da PASS
+T182 ctor-defaults inputs=[32, 256, null] result=[32, 256, null] sha256=b8c9584eed1c02f1d56ebc9f62118f28b5b18fbaacb07bea2900da75c88c5e34 PASS
+T183 ctor-target-raised-to-minimum inputs=[32, 10, null] result=[32, 32, null] sha256=3697dfcd44d212b8cfa9ddd6c02b9273a7e5239bcc1c3db2f1eaa130bab1f0ac PASS
+T184 ctor-maximum-raised-to-target inputs=[32, 256, 100] result=[32, 256, 256] sha256=d5ec785c5c4f0702625a130c54d23dc0b32d6ceb228512cbdd8ef29c43892164 PASS
+T185 ctor-standalone-minimum inputs=[32, 256, null, true] result=[1000, 1000, null] sha256=85f109bc45f9bb4494475ede1df29ca424b1a94dc36a4cffbcecd08bd6679266 PASS
+T186 setup-clamps-normal inputs=[5000, 50] result=[1000, 50] sha256=3a098e78129c8566329e7761fb083008ccb1efad38a6f747faf7d2835f104cae PASS
+T187 setup-clamps-slow inputs=[20, 500] result=[20, 100] sha256=cded4194dc9096d3814108d9b233ef6833b814447a3fafa74f61922cdf971fc4 PASS
+T188 setup-max-lt-min-throws inputs=[20, 50, 10] result="throw:min-exceeds-max" sha256=08b495fc170b14c8aa507113101faad5c1a311d7681431df2cbec89bb79ebf4d PASS
+T189 setup-max-lt-min-sa-throws inputs=[20, 50, 500] result="throw:min-sa-exceeds-max" sha256=ade3334efe582dc2170960a62baf9076fbfa64682a6cd28303885369cd4cb867 PASS
+T190 setup-max-ok inputs=[20, 50, 1000] result=[20, 50] sha256=d6acc24921738d3fda75d578a71c2b1ea3461a0fa24a7382de742f904af4743f PASS
+txq_harness: 190 cases, 0 failures, 190 distinct sha256 digests
+txq_harness: ALL CHECKS PASSED
